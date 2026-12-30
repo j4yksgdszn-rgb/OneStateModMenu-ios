@@ -158,7 +158,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         OSMakeSection(@"Scene", @[
             OSToggle(@"world.freezeNPCs", @"Freeze NPCs", @"", NO),
             OSToggle(@"world.freeCamera", @"Free Camera", @"", NO),
-            OSButton(@"world.teleportCoords", @"Teletransporte a coordenadas", @"", @"teleportCoords"),
+            OSButton(@"world.teleportCoords", @"Teleport to Coords", @"", @"teleportCoords"),
         ]),
         OSMakeSection(@"Economía", @[
             OSButton(@"world.setMoney", @"Establecer dinero", @"Se sincroniza con el servidor", @"setMoney"),
