@@ -144,8 +144,8 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"vehicle.unlockAll", @"Unlock All", @"", NO),
             OSToggle(@"vehicle.instantEnter", @"Instant Enter", @"", NO),
         ]),
-        OSMakeSection(@"Catálogo", @[
-            OSButton(@"vehicle.catalog.all", @"Abrir catálogo de coches y motos", @"Todos los Vehicles del juego", @"focusCatalog"),
+        OSMakeSection(@"Catalog", @[
+            OSButton(@"vehicle.catalog.all", @"Abrir Catalog de coches y motos", @"Todos los Vehicles del juego", @"focusCatalog"),
         ]),
     ]);
 
@@ -203,7 +203,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
     ]);
 
-    // Catálogo de Vehicles: una fila por coche o moto, filtrable con el buscador.
+    // Catalog de Vehicles: una fila por coche o moto, filtrable con el buscador.
     NSMutableArray<OSRow *> *vehicleRows = [NSMutableArray array];
     NSInteger count = [OSVehicleSpawner vehicleCount];
     for (NSInteger i = 0; i < count; i++) {
@@ -216,7 +216,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         vehicle.sections = @[
             vehicle.sections.firstObject,
             vehicle.sections.lastObject,
-            OSMakeSection(@"Catálogo de Vehicles", vehicleRows),
+            OSMakeSection(@"Catalog de Vehicles", vehicleRows),
         ];
     }
 
