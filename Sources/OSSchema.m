@@ -157,7 +157,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
         OSMakeSection(@"Scene", @[
             OSToggle(@"world.freezeNPCs", @"Freeze NPCs", @"", NO),
-            OSToggle(@"world.freeCamera", @"Cámara libre", @"", NO),
+            OSToggle(@"world.freeCamera", @"Free Camera", @"", NO),
             OSButton(@"world.teleportCoords", @"Teletransporte a coordenadas", @"", @"teleportCoords"),
         ]),
         OSMakeSection(@"Economía", @[
