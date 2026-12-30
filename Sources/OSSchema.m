@@ -149,7 +149,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
     ]);
 
-    OSTab *world = OSMakeTab(@"world", @"Mundo", @"globe", @[
+    OSTab *world = OSMakeTab(@"world", @"World", @"globe", @[
         OSMakeSection(@"Tiempo", @[
             OSSlider(@"world.timeScale", @"Escala de tiempo", 0.1, 5.0, 1.0, @"x", 2),
             OSSlider(@"world.timeOfDay", @"Hora del día", 0, 24, 12, @"h", 0),
