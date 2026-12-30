@@ -108,7 +108,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"esp.distance", @"Distance", @"", YES),
             OSToggle(@"esp.skeleton", @"Skeleton", @"", NO),
             OSToggle(@"esp.snaplines", @"Snaplines", @"", NO),
-            OSToggle(@"esp.enemiesOnly", @"Solo enemigos", @"", YES),
+            OSToggle(@"esp.enemiesOnly", @"Enemies Only", @"", YES),
         ]),
         OSMakeSection(@"Vehículos y escena", @[
             OSToggle(@"esp.vehicles", @"ESP de vehículos", @"", NO),
