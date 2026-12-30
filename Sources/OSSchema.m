@@ -155,7 +155,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSSlider(@"world.timeOfDay", @"Time of Day", 0, 24, 12, @"h", 0),
             OSChoice(@"world.weather", @"Clear", @[@"Clear", @"Rain", @"Fog", @"Storm", @"Snow"], 0),
         ]),
-        OSMakeSection(@"Escena", @[
+        OSMakeSection(@"Scene", @[
             OSToggle(@"world.freezeNPCs", @"Congelar NPCs", @"", NO),
             OSToggle(@"world.freeCamera", @"Cámara libre", @"", NO),
             OSButton(@"world.teleportCoords", @"Teletransporte a coordenadas", @"", @"teleportCoords"),
