@@ -162,7 +162,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
         OSMakeSection(@"Economy", @[
             OSButton(@"world.setMoney", @"Set Money", @"Syncs with server", @"setMoney"),
-            OSButton(@"world.setLevel", @"Establecer nivel", @"Syncs with server", @"setLevel"),
+            OSButton(@"world.setLevel", @"Set Level", @"Syncs with server", @"setLevel"),
             OSButton(@"world.setXP", @"Establecer XP", @"Syncs with server", @"setXP"),
             OSButton(@"world.unlockItems", @"Desbloquear objetos", @"Puede sincronizarse con el servidor", @"unlockItems"),
         ]),
