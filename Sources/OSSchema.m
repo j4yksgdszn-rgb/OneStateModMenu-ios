@@ -124,7 +124,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"player.infiniteStamina", @"Infinite Stamina", @"", NO),
             OSSlider(@"player.speed", @"Speed", 0.5, 5.0, 1.0, @"x", 1),
             OSSlider(@"player.jump", @"Jump Height", 0.5, 5.0, 1.0, @"x", 1),
-            OSToggle(@"player.fly", @"Volar", @"", NO),
+            OSToggle(@"player.fly", @"fly", @"", NO),
             OSToggle(@"player.noclip", @"Noclip", @"", NO),
         ]),
         OSMakeSection(@"Combate y utilidades", @[
