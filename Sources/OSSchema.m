@@ -181,7 +181,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSButton(@"account.RainKeychain", @"Clear Keychain", @"", @"RainKeychain"),
             OSButton(@"account.RainDefaults", @"Clear NSUserDefaults", @"", @"RainDefaults"),
             OSButton(@"account.RainCaches", @"Borrar cachés y cookies", @"", @"RainCaches"),
-            OSButton(@"account.RainGroups", @"Borrar contenedores de grupo", @"", @"RainGroups"),
+            OSButton(@"account.RainGroups", @"Clear Group Containers", @"", @"RainGroups"),
             OSButton(@"account.randomizeIDs", @"Aleatorizar identificadores", @"", @"randomizeIDs"),
         ]),
         OSMakeSection(@"Sesión", @[
