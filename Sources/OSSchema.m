@@ -95,7 +95,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"aim.ignoreNPC", @"Ignore NPCs", @"", YES),
             OSToggle(@"aim.visibility", @"Check Visibility", @"Don't Aim Through Walls", NO),
             OSToggle(@"aim.showFOV", @"Show FOV Circle", @"", YES),
-            OSChoice(@"aim.trigger", @"Trigger On", @[@"Always", @"Fire Button", @"Mira"], 0),
+            OSChoice(@"aim.trigger", @"Trigger On", @[@"Always", @"Fire Button", @"Scope"], 0),
         ]),
     ]);
 
