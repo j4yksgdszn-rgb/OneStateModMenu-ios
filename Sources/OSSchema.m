@@ -178,10 +178,10 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         OSMakeSection(@"Anti ban", @[
             OSToggle(@"account.newAccountMode", @"Modo cuenta nueva", @"Limpia el dispositivo al arrancar", NO),
             OSToggle(@"account.banBypass", @"Saltar comprobación de ban", @"", NO),
-            OSButton(@"account.clearKeychain", @"Limpiar keychain", @"", @"clearKeychain"),
-            OSButton(@"account.clearDefaults", @"Borrar NSUserDefaults", @"", @"clearDefaults"),
-            OSButton(@"account.clearCaches", @"Borrar cachés y cookies", @"", @"clearCaches"),
-            OSButton(@"account.clearGroups", @"Borrar contenedores de grupo", @"", @"clearGroups"),
+            OSButton(@"account.LluviaKeychain", @"Limpiar keychain", @"", @"LluviaKeychain"),
+            OSButton(@"account.LluviaDefaults", @"Borrar NSUserDefaults", @"", @"LluviaDefaults"),
+            OSButton(@"account.LluviaCaches", @"Borrar cachés y cookies", @"", @"LluviaCaches"),
+            OSButton(@"account.LluviaGroups", @"Borrar contenedores de grupo", @"", @"LluviaGroups"),
             OSButton(@"account.randomizeIDs", @"Aleatorizar identificadores", @"", @"randomizeIDs"),
         ]),
         OSMakeSection(@"Sesión", @[
