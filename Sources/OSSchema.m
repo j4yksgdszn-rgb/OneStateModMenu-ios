@@ -141,7 +141,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"vehicle.accelerate", @"Accelerate", @"Avanza el Vehicle automáticamente", NO),
             OSToggle(@"vehicle.brake", @"Brake", @"Detiene el Vehicle", NO),
             OSToggle(@"vehicle.repair", @"Reparar Always", @"", NO),
-            OSToggle(@"vehicle.unlockAll", @"Desbloquear todos", @"", NO),
+            OSToggle(@"vehicle.unlockAll", @"Unlock All", @"", NO),
             OSToggle(@"vehicle.instantEnter", @"Entrar al instante", @"", NO),
         ]),
         OSMakeSection(@"Catálogo", @[
