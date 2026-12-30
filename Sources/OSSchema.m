@@ -110,7 +110,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"esp.snaplines", @"Snaplines", @"", NO),
             OSToggle(@"esp.enemiesOnly", @"Enemies Only", @"", YES),
         ]),
-        OSMakeSection(@"Vehículos y escena", @[
+        OSMakeSection(@"Vehicles & World", @[
             OSToggle(@"esp.vehicles", @"ESP de vehículos", @"", NO),
             OSToggle(@"esp.vehicleNames", @"Names de vehículos", @"", YES),
             OSSlider(@"esp.maxDistance", @"Distance máxima", 10, 500, 150, @"m", 0),
