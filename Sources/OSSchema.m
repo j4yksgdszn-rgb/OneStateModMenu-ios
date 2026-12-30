@@ -176,7 +176,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
 
     OSTab *account = OSMakeTab(@"account", @"Accounta", @"person.crop.circle", @[
         OSMakeSection(@"Anti ban", @[
-            OSToggle(@"account.newAccountMode", @"Modo Accounta nueva", @"Limpia el dispositivo al arrancar", NO),
+            OSToggle(@"account.newAccountMode", @"Modo Accounta nueva", @"Clears device on launch", NO),
             OSToggle(@"account.banBypass", @"Saltar comprobación de ban", @"", NO),
             OSButton(@"account.RainKeychain", @"Limpiar keychain", @"", @"RainKeychain"),
             OSButton(@"account.RainDefaults", @"Borrar NSUserDefaults", @"", @"RainDefaults"),
