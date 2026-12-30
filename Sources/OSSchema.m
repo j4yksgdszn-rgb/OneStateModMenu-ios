@@ -127,7 +127,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"player.fly", @"fly", @"", NO),
             OSToggle(@"player.noclip", @"Noclip", @"", NO),
         ]),
-        OSMakeSection(@"Combate y utilidades", @[
+        OSMakeSection(@"Combat & Utility", @[
             OSToggle(@"player.infiniteAmmo", @"Munición infinita", @"", NO),
             OSToggle(@"player.noRecoil", @"Sin retroceso", @"", NO),
             OSToggle(@"player.fastReload", @"Recarga rápida", @"", NO),
