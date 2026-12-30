@@ -153,7 +153,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         OSMakeSection(@"Time", @[
             OSSlider(@"world.timeScale", @"Escala de Time", 0.1, 5.0, 1.0, @"x", 2),
             OSSlider(@"world.timeOfDay", @"Time of Day", 0, 24, 12, @"h", 0),
-            OSChoice(@"world.weather", @"Despejado", @[@"Despejado", @"Lluvia", @"Niebla", @"Tormenta", @"Nieve"], 0),
+            OSChoice(@"world.weather", @"Clear", @[@"Clear", @"Lluvia", @"Niebla", @"Tormenta", @"Nieve"], 0),
         ]),
         OSMakeSection(@"Escena", @[
             OSToggle(@"world.freezeNPCs", @"Congelar NPCs", @"", NO),
