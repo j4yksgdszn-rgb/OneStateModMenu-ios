@@ -128,7 +128,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"player.noclip", @"Noclip", @"", NO),
         ]),
         OSMakeSection(@"Combat & Utility", @[
-            OSToggle(@"player.infiniteAmmo", @"Munición infinita", @"", NO),
+            OSToggle(@"player.infiniteAmmo", @"Infinite Ammo", @"", NO),
             OSToggle(@"player.noRecoil", @"Sin retroceso", @"", NO),
             OSToggle(@"player.fastReload", @"Recarga rápida", @"", NO),
             OSButton(@"player.teleportMarker", @"Teletransporte al marcador", @"", @"teleportMarker"),
