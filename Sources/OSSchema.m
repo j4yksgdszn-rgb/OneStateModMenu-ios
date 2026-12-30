@@ -95,7 +95,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"aim.ignoreNPC", @"Ignore NPCs", @"", YES),
             OSToggle(@"aim.visibility", @"Check Visibility", @"Don't Aim Through Walls", NO),
             OSToggle(@"aim.showFOV", @"Show FOV Circle", @"", YES),
-            OSChoice(@"aim.trigger", @"Trigger On", @[@"Siempre", @"Botón de disparo", @"Mira"], 0),
+            OSChoice(@"aim.trigger", @"Trigger On", @[@"Always", @"Botón de disparo", @"Mira"], 0),
         ]),
     ]);
 
@@ -140,7 +140,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSSlider(@"vehicle.speed", @"Multiplicador de velocidad", 0.5, 5.0, 1.0, @"x", 1),
             OSToggle(@"vehicle.accelerate", @"Acelerar", @"Avanza el vehículo automáticamente", NO),
             OSToggle(@"vehicle.brake", @"Frenar", @"Detiene el vehículo", NO),
-            OSToggle(@"vehicle.repair", @"Reparar siempre", @"", NO),
+            OSToggle(@"vehicle.repair", @"Reparar Always", @"", NO),
             OSToggle(@"vehicle.unlockAll", @"Desbloquear todos", @"", NO),
             OSToggle(@"vehicle.instantEnter", @"Entrar al instante", @"", NO),
         ]),
