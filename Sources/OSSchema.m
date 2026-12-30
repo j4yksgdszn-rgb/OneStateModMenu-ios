@@ -142,7 +142,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"vehicle.brake", @"Brake", @"Detiene el Vehicle", NO),
             OSToggle(@"vehicle.repair", @"Reparar Always", @"", NO),
             OSToggle(@"vehicle.unlockAll", @"Unlock All", @"", NO),
-            OSToggle(@"vehicle.instantEnter", @"Entrar al instante", @"", NO),
+            OSToggle(@"vehicle.instantEnter", @"Instant Enter", @"", NO),
         ]),
         OSMakeSection(@"Catálogo", @[
             OSButton(@"vehicle.catalog.all", @"Abrir catálogo de coches y motos", @"Todos los Vehicles del juego", @"focusCatalog"),
