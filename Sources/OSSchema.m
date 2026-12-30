@@ -112,7 +112,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
         OSMakeSection(@"Vehicles & World", @[
             OSToggle(@"esp.vehicles", @"Vehicle ESP", @"", NO),
-            OSToggle(@"esp.vehicleNames", @"Names de vehículos", @"", YES),
+            OSToggle(@"esp.vehicleNames", @"Names de Vehicles", @"", YES),
             OSSlider(@"esp.maxDistance", @"Distance máxima", 10, 500, 150, @"m", 0),
             OSSlider(@"esp.opacity", @"Opacity", 0.1, 1.0, 0.85, @"", 2),
         ]),
@@ -135,17 +135,17 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
     ]);
 
-    OSTab *vehicle = OSMakeTab(@"vehicle", @"Vehículo", @"car.fill", @[
+    OSTab *vehicle = OSMakeTab(@"vehicle", @"Vehicle", @"car.fill", @[
         OSMakeSection(@"Ajustes", @[
             OSSlider(@"vehicle.speed", @"Multiplicador de Speed", 0.5, 5.0, 1.0, @"x", 1),
-            OSToggle(@"vehicle.accelerate", @"Acelerar", @"Avanza el vehículo automáticamente", NO),
-            OSToggle(@"vehicle.brake", @"Frenar", @"Detiene el vehículo", NO),
+            OSToggle(@"vehicle.accelerate", @"Acelerar", @"Avanza el Vehicle automáticamente", NO),
+            OSToggle(@"vehicle.brake", @"Frenar", @"Detiene el Vehicle", NO),
             OSToggle(@"vehicle.repair", @"Reparar Always", @"", NO),
             OSToggle(@"vehicle.unlockAll", @"Desbloquear todos", @"", NO),
             OSToggle(@"vehicle.instantEnter", @"Entrar al instante", @"", NO),
         ]),
         OSMakeSection(@"Catálogo", @[
-            OSButton(@"vehicle.catalog.all", @"Abrir catálogo de coches y motos", @"Todos los vehículos del juego", @"focusCatalog"),
+            OSButton(@"vehicle.catalog.all", @"Abrir catálogo de coches y motos", @"Todos los Vehicles del juego", @"focusCatalog"),
         ]),
     ]);
 
@@ -203,7 +203,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
     ]);
 
-    // Catálogo de vehículos: una fila por coche o moto, filtrable con el buscador.
+    // Catálogo de Vehicles: una fila por coche o moto, filtrable con el buscador.
     NSMutableArray<OSRow *> *vehicleRows = [NSMutableArray array];
     NSInteger count = [OSVehicleSpawner vehicleCount];
     for (NSInteger i = 0; i < count; i++) {
@@ -216,7 +216,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         vehicle.sections = @[
             vehicle.sections.firstObject,
             vehicle.sections.lastObject,
-            OSMakeSection(@"Catálogo de vehículos", vehicleRows),
+            OSMakeSection(@"Catálogo de Vehicles", vehicleRows),
         ];
     }
 
