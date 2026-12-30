@@ -194,7 +194,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSSlider(@"menu.scale", @"Escala del Menu", 0.7, 1.3, 1.0, @"x", 2),
             OSSlider(@"menu.opacity", @"Opacity del panel", 0.5, 1.0, 0.95, @"", 2),
             OSChoice(@"menu.accent", @"Accent Color", @[@"Purple", @"Green", @"Blue", @"Red"], 0),
-            OSToggle(@"menu.threeFinger", @"Ocultar con tres dedos", @"", YES),
+            OSToggle(@"menu.threeFinger", @"Hide with Three Fingers", @"", YES),
         ]),
         OSMakeSection(@"Aplicación", @[
             OSButton(@"menu.debugReport", @"Guardar informe de depuración", @"Clases resueltas y pendientes", @"debugReport"),
