@@ -196,7 +196,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSChoice(@"menu.accent", @"Accent Color", @[@"Purple", @"Green", @"Blue", @"Red"], 0),
             OSToggle(@"menu.threeFinger", @"Hide with Three Fingers", @"", YES),
         ]),
-        OSMakeSection(@"Aplicación", @[
+        OSMakeSection(@"Application", @[
             OSButton(@"menu.debugReport", @"Guardar informe de depuración", @"Clases resueltas y pendientes", @"debugReport"),
             OSButton(@"menu.resetSettings", @"Restablecer ", @"", @"resetSettings"),
             OSButton(@"menu.about", @"Acerca de", @"One State Mod Menu 1.0.0", @"about"),
