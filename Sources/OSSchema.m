@@ -118,7 +118,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
     ]);
 
-    OSTab *player = OSMakeTab(@"player", @"Jugador", @"figure.walk", @[
+    OSTab *player = OSMakeTab(@"player", @"Player", @"figure.walk", @[
         OSMakeSection(@"Movimiento", @[
             OSToggle(@"player.godMode", @"Modo dios", @"", NO),
             OSToggle(@"player.infiniteStamina", @"Estamina infinita", @"", NO),
