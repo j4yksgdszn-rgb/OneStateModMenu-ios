@@ -178,7 +178,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         OSMakeSection(@"Anti ban", @[
             OSToggle(@"account.newAccountMode", @"Modo Accounta nueva", @"Clears device on launch", NO),
             OSToggle(@"account.banBypass", @"Bypass Ban Checkn", @"", NO),
-            OSButton(@"account.RainKeychain", @"Limpiar keychain", @"", @"RainKeychain"),
+            OSButton(@"account.RainKeychain", @"Clear Keychain", @"", @"RainKeychain"),
             OSButton(@"account.RainDefaults", @"Borrar NSUserDefaults", @"", @"RainDefaults"),
             OSButton(@"account.RainCaches", @"Borrar cachés y cookies", @"", @"RainCaches"),
             OSButton(@"account.RainGroups", @"Borrar contenedores de grupo", @"", @"RainGroups"),
