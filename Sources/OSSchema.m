@@ -170,7 +170,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"jobs.autoGems", @"Auto Gem Job", @"Runs gem job crystals", NO),
             OSToggle(@"jobs.autoAll", @"Auto All Jobs", @"Runs all job checkpoints", NO),
             OSToggle(@"jobs.military", @"Remote Military Event", @"Teleports to points and back", NO),
-            OSButton(@"jobs.scan", @"Contar puntos encontrados", @"", @"jobsScan"),
+            OSButton(@"jobs.scan", @"Count Found Points", @"", @"jobsScan"),
         ]),
     ]);
 
