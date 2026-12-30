@@ -90,7 +90,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSChoice(@"aim.bone", @"Target Bone", @[@"Head", @"Neck", @"Chest", @"Pelvis"], 0),
             OSToggle(@"aim.silent", @"Silent aim", @"Dispara sin mover la cámara", NO),
         ]),
-        OSMakeSection(@"Opciones", @[
+        OSMakeSection(@"Options", @[
             OSToggle(@"aim.vehicles", @"Apuntar a vehículos", @"", NO),
             OSToggle(@"aim.ignoreNPC", @"Ignorar NPCs", @"", YES),
             OSToggle(@"aim.visibility", @"Comprobar visibilidad", @"No apuntar a través de paredes", NO),
