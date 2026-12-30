@@ -102,7 +102,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
     OSTab *esp = OSMakeTab(@"esp", @"ESP", @"viewfinder", @[
         OSMakeSection(@"Players", @[
             OSToggle(@"esp.enabled", @"aimbot ESP", @"", NO),
-            OSToggle(@"esp.boxes", @"Cajas", @"", YES),
+            OSToggle(@"esp.boxes", @"Boxes", @"", YES),
             OSToggle(@"esp.names", @"Nombres", @"", YES),
             OSToggle(@"esp.health", @"Barras de vida", @"", YES),
             OSToggle(@"esp.distance", @"Distancia", @"", YES),
