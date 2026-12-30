@@ -122,7 +122,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         OSMakeSection(@"Movement", @[
             OSToggle(@"player.godMode", @"God Mode", @"", NO),
             OSToggle(@"player.infiniteStamina", @"Infinite Stamina", @"", NO),
-            OSSlider(@"player.speed", @"Velocidad", 0.5, 5.0, 1.0, @"x", 1),
+            OSSlider(@"player.speed", @"Speed", 0.5, 5.0, 1.0, @"x", 1),
             OSSlider(@"player.jump", @"Fuerza de salto", 0.5, 5.0, 1.0, @"x", 1),
             OSToggle(@"player.fly", @"Volar", @"", NO),
             OSToggle(@"player.noclip", @"Noclip", @"", NO),
@@ -137,7 +137,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
 
     OSTab *vehicle = OSMakeTab(@"vehicle", @"Vehículo", @"car.fill", @[
         OSMakeSection(@"Ajustes", @[
-            OSSlider(@"vehicle.speed", @"Multiplicador de velocidad", 0.5, 5.0, 1.0, @"x", 1),
+            OSSlider(@"vehicle.speed", @"Multiplicador de Speed", 0.5, 5.0, 1.0, @"x", 1),
             OSToggle(@"vehicle.accelerate", @"Acelerar", @"Avanza el vehículo automáticamente", NO),
             OSToggle(@"vehicle.brake", @"Frenar", @"Detiene el vehículo", NO),
             OSToggle(@"vehicle.repair", @"Reparar Always", @"", NO),
