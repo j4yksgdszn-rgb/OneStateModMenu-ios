@@ -105,7 +105,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"esp.boxes", @"Boxes", @"", YES),
             OSToggle(@"esp.names", @"Names", @"", YES),
             OSToggle(@"esp.health", @"Health Bars", @"", YES),
-            OSToggle(@"esp.distance", @"Distancia", @"", YES),
+            OSToggle(@"esp.distance", @"Distance", @"", YES),
             OSToggle(@"esp.skeleton", @"Esqueleto", @"", NO),
             OSToggle(@"esp.snaplines", @"Líneas al centro", @"", NO),
             OSToggle(@"esp.enemiesOnly", @"Solo enemigos", @"", YES),
@@ -113,7 +113,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         OSMakeSection(@"Vehículos y escena", @[
             OSToggle(@"esp.vehicles", @"ESP de vehículos", @"", NO),
             OSToggle(@"esp.vehicleNames", @"Names de vehículos", @"", YES),
-            OSSlider(@"esp.maxDistance", @"Distancia máxima", 10, 500, 150, @"m", 0),
+            OSSlider(@"esp.maxDistance", @"Distance máxima", 10, 500, 150, @"m", 0),
             OSSlider(@"esp.opacity", @"Opacidad", 0.1, 1.0, 0.85, @"", 2),
         ]),
     ]);
