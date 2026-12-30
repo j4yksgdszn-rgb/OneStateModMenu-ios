@@ -131,7 +131,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"player.infiniteAmmo", @"Infinite Ammo", @"", NO),
             OSToggle(@"player.noRecoil", @"No Recoil", @"", NO),
             OSToggle(@"player.fastReload", @"Fast Reload", @"", NO),
-            OSButton(@"player.teleportMarker", @"Teletransporte al marcador", @"", @"teleportMarker"),
+            OSButton(@"player.teleportMarker", @"Teleport to Marker", @"", @"teleportMarker"),
         ]),
     ]);
 
