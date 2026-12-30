@@ -199,7 +199,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         OSMakeSection(@"Application", @[
             OSButton(@"menu.debugReport", @"Save Debug Report", @"Resolved & Pending Classes", @"debugReport"),
             OSButton(@"menu.resetSettings", @"Restablecer ", @"", @"resetSettings"),
-            OSButton(@"menu.about", @"Acerca de", @"One State Mod Menu 1.0.0", @"about"),
+            OSButton(@"menu.about", @"About", @"One State Mod Menu 1.0.0", @"about"),
         ]),
     ]);
 
