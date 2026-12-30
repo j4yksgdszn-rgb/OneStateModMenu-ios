@@ -103,7 +103,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         OSMakeSection(@"Players", @[
             OSToggle(@"esp.enabled", @"aimbot ESP", @"", NO),
             OSToggle(@"esp.boxes", @"Boxes", @"", YES),
-            OSToggle(@"esp.names", @"Nombres", @"", YES),
+            OSToggle(@"esp.names", @"Names", @"", YES),
             OSToggle(@"esp.health", @"Barras de vida", @"", YES),
             OSToggle(@"esp.distance", @"Distancia", @"", YES),
             OSToggle(@"esp.skeleton", @"Esqueleto", @"", NO),
@@ -112,7 +112,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
         OSMakeSection(@"Vehículos y escena", @[
             OSToggle(@"esp.vehicles", @"ESP de vehículos", @"", NO),
-            OSToggle(@"esp.vehicleNames", @"Nombres de vehículos", @"", YES),
+            OSToggle(@"esp.vehicleNames", @"Names de vehículos", @"", YES),
             OSSlider(@"esp.maxDistance", @"Distancia máxima", 10, 500, 150, @"m", 0),
             OSSlider(@"esp.opacity", @"Opacidad", 0.1, 1.0, 0.85, @"", 2),
         ]),
