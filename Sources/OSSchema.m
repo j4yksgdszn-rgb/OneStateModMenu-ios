@@ -111,7 +111,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"esp.enemiesOnly", @"Enemies Only", @"", YES),
         ]),
         OSMakeSection(@"Vehicles & World", @[
-            OSToggle(@"esp.vehicles", @"ESP de vehículos", @"", NO),
+            OSToggle(@"esp.vehicles", @"Vehicle ESP", @"", NO),
             OSToggle(@"esp.vehicleNames", @"Names de vehículos", @"", YES),
             OSSlider(@"esp.maxDistance", @"Distance máxima", 10, 500, 150, @"m", 0),
             OSSlider(@"esp.opacity", @"Opacidad", 0.1, 1.0, 0.85, @"", 2),
