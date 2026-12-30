@@ -167,7 +167,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSButton(@"world.unlockItems", @"May sync with server", @"May sync with server", @"unlockItems"),
         ]),
         OSMakeSection(@"Jobs & Events", @[
-            OSToggle(@"jobs.autoGems", @"Auto trabajo de gemas", @"Recorre los cristales del trabajo de gemas", NO),
+            OSToggle(@"jobs.autoGems", @"Auto Gem Job", @"Recorre los cristales del trabajo de gemas", NO),
             OSToggle(@"jobs.autoAll", @"Auto todos los trabajos", @"Recorre los puntos de todos los trabajos", NO),
             OSToggle(@"jobs.military", @"Evento militar desde lejos", @"Te lleva a sus puntos y te devuelve", NO),
             OSButton(@"jobs.scan", @"Contar puntos encontrados", @"", @"jobsScan"),
