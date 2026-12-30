@@ -153,7 +153,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         OSMakeSection(@"Time", @[
             OSSlider(@"world.timeScale", @"Escala de Time", 0.1, 5.0, 1.0, @"x", 2),
             OSSlider(@"world.timeOfDay", @"Time of Day", 0, 24, 12, @"h", 0),
-            OSChoice(@"world.weather", @"Clear", @[@"Clear", @"Lluvia", @"Niebla", @"Tormenta", @"Nieve"], 0),
+            OSChoice(@"world.weather", @"Clear", @[@"Clear", @"Rain", @"Niebla", @"Tormenta", @"Nieve"], 0),
         ]),
         OSMakeSection(@"Escena", @[
             OSToggle(@"world.freezeNPCs", @"Congelar NPCs", @"", NO),
@@ -178,10 +178,10 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         OSMakeSection(@"Anti ban", @[
             OSToggle(@"account.newAccountMode", @"Modo cuenta nueva", @"Limpia el dispositivo al arrancar", NO),
             OSToggle(@"account.banBypass", @"Saltar comprobación de ban", @"", NO),
-            OSButton(@"account.LluviaKeychain", @"Limpiar keychain", @"", @"LluviaKeychain"),
-            OSButton(@"account.LluviaDefaults", @"Borrar NSUserDefaults", @"", @"LluviaDefaults"),
-            OSButton(@"account.LluviaCaches", @"Borrar cachés y cookies", @"", @"LluviaCaches"),
-            OSButton(@"account.LluviaGroups", @"Borrar contenedores de grupo", @"", @"LluviaGroups"),
+            OSButton(@"account.RainKeychain", @"Limpiar keychain", @"", @"RainKeychain"),
+            OSButton(@"account.RainDefaults", @"Borrar NSUserDefaults", @"", @"RainDefaults"),
+            OSButton(@"account.RainCaches", @"Borrar cachés y cookies", @"", @"RainCaches"),
+            OSButton(@"account.RainGroups", @"Borrar contenedores de grupo", @"", @"RainGroups"),
             OSButton(@"account.randomizeIDs", @"Aleatorizar identificadores", @"", @"randomizeIDs"),
         ]),
         OSMakeSection(@"Sesión", @[
