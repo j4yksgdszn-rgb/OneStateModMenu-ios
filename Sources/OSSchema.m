@@ -114,7 +114,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"esp.vehicles", @"Vehicle ESP", @"", NO),
             OSToggle(@"esp.vehicleNames", @"Names de vehículos", @"", YES),
             OSSlider(@"esp.maxDistance", @"Distance máxima", 10, 500, 150, @"m", 0),
-            OSSlider(@"esp.opacity", @"Opacidad", 0.1, 1.0, 0.85, @"", 2),
+            OSSlider(@"esp.opacity", @"Opacity", 0.1, 1.0, 0.85, @"", 2),
         ]),
     ]);
 
@@ -192,7 +192,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
     OSTab *settings = OSMakeTab(@"settings", @"Ajustes", @"gearshape.fill", @[
         OSMakeSection(@"Menú", @[
             OSSlider(@"menu.scale", @"Escala del menú", 0.7, 1.3, 1.0, @"x", 2),
-            OSSlider(@"menu.opacity", @"Opacidad del panel", 0.5, 1.0, 0.95, @"", 2),
+            OSSlider(@"menu.opacity", @"Opacity del panel", 0.5, 1.0, 0.95, @"", 2),
             OSChoice(@"menu.accent", @"Color de acento", @[@"Morado", @"Verde", @"Azul", @"Rojo"], 0),
             OSToggle(@"menu.threeFinger", @"Ocultar con tres dedos", @"", YES),
         ]),
