@@ -161,9 +161,9 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSButton(@"world.teleportCoords", @"Teleport to Coords", @"", @"teleportCoords"),
         ]),
         OSMakeSection(@"Economy", @[
-            OSButton(@"world.setMoney", @"Set Money", @"Se sincroniza con el servidor", @"setMoney"),
-            OSButton(@"world.setLevel", @"Establecer nivel", @"Se sincroniza con el servidor", @"setLevel"),
-            OSButton(@"world.setXP", @"Establecer XP", @"Se sincroniza con el servidor", @"setXP"),
+            OSButton(@"world.setMoney", @"Set Money", @"Syncs with server", @"setMoney"),
+            OSButton(@"world.setLevel", @"Establecer nivel", @"Syncs with server", @"setLevel"),
+            OSButton(@"world.setXP", @"Establecer XP", @"Syncs with server", @"setXP"),
             OSButton(@"world.unlockItems", @"Desbloquear objetos", @"Puede sincronizarse con el servidor", @"unlockItems"),
         ]),
         OSMakeSection(@"Trabajos y eventos", @[
