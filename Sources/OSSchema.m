@@ -136,7 +136,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
     ]);
 
     OSTab *vehicle = OSMakeTab(@"vehicle", @"Vehicle", @"car.fill", @[
-        OSMakeSection(@"Ajustes", @[
+        OSMakeSection(@"", @[
             OSSlider(@"vehicle.speed", @"Multiplicador de Speed", 0.5, 5.0, 1.0, @"x", 1),
             OSToggle(@"vehicle.accelerate", @"Acelerar", @"Avanza el Vehicle automáticamente", NO),
             OSToggle(@"vehicle.brake", @"Frenar", @"Detiene el Vehicle", NO),
@@ -189,7 +189,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
     ]);
 
-    OSTab *settings = OSMakeTab(@"settings", @"Ajustes", @"gearshape.fill", @[
+    OSTab *settings = OSMakeTab(@"settings", @"", @"gearshape.fill", @[
         OSMakeSection(@"Menú", @[
             OSSlider(@"menu.scale", @"Escala del menú", 0.7, 1.3, 1.0, @"x", 2),
             OSSlider(@"menu.opacity", @"Opacity del panel", 0.5, 1.0, 0.95, @"", 2),
@@ -198,7 +198,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
         OSMakeSection(@"Aplicación", @[
             OSButton(@"menu.debugReport", @"Guardar informe de depuración", @"Clases resueltas y pendientes", @"debugReport"),
-            OSButton(@"menu.resetSettings", @"Restablecer ajustes", @"", @"resetSettings"),
+            OSButton(@"menu.resetSettings", @"Restablecer ", @"", @"resetSettings"),
             OSButton(@"menu.about", @"Acerca de", @"One State Mod Menu 1.0.0", @"about"),
         ]),
     ]);
