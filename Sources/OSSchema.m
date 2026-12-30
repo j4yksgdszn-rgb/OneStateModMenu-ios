@@ -100,7 +100,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
     ]);
 
     OSTab *esp = OSMakeTab(@"esp", @"ESP", @"viewfinder", @[
-        OSMakeSection(@"Jugadores", @[
+        OSMakeSection(@"Players", @[
             OSToggle(@"esp.enabled", @"aimbot ESP", @"", NO),
             OSToggle(@"esp.boxes", @"Cajas", @"", YES),
             OSToggle(@"esp.names", @"Nombres", @"", YES),
