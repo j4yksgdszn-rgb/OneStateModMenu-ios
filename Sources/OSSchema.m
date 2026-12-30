@@ -104,7 +104,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"esp.enabled", @"aimbot ESP", @"", NO),
             OSToggle(@"esp.boxes", @"Boxes", @"", YES),
             OSToggle(@"esp.names", @"Names", @"", YES),
-            OSToggle(@"esp.health", @"Barras de vida", @"", YES),
+            OSToggle(@"esp.health", @"Health Bars", @"", YES),
             OSToggle(@"esp.distance", @"Distancia", @"", YES),
             OSToggle(@"esp.skeleton", @"Esqueleto", @"", NO),
             OSToggle(@"esp.snaplines", @"Líneas al centro", @"", NO),
