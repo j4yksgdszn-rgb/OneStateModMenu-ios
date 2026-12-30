@@ -168,7 +168,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
         ]),
         OSMakeSection(@"Jobs & Events", @[
             OSToggle(@"jobs.autoGems", @"Auto Gem Job", @"Runs gem job crystals", NO),
-            OSToggle(@"jobs.autoAll", @"Auto todos los trabajos", @"Recorre los puntos de todos los trabajos", NO),
+            OSToggle(@"jobs.autoAll", @"Auto All Jobs", @"Recorre los puntos de todos los trabajos", NO),
             OSToggle(@"jobs.military", @"Evento militar desde lejos", @"Te lleva a sus puntos y te devuelve", NO),
             OSButton(@"jobs.scan", @"Contar puntos encontrados", @"", @"jobsScan"),
         ]),
