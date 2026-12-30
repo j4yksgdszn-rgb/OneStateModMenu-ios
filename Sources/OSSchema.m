@@ -123,7 +123,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"player.godMode", @"God Mode", @"", NO),
             OSToggle(@"player.infiniteStamina", @"Infinite Stamina", @"", NO),
             OSSlider(@"player.speed", @"Speed", 0.5, 5.0, 1.0, @"x", 1),
-            OSSlider(@"player.jump", @"Fuerza de salto", 0.5, 5.0, 1.0, @"x", 1),
+            OSSlider(@"player.jump", @"Jump Height", 0.5, 5.0, 1.0, @"x", 1),
             OSToggle(@"player.fly", @"Volar", @"", NO),
             OSToggle(@"player.noclip", @"Noclip", @"", NO),
         ]),
