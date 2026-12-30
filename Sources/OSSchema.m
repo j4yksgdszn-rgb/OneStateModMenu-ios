@@ -184,8 +184,8 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSButton(@"account.RainGroups", @"Clear Group Containers", @"", @"RainGroups"),
             OSButton(@"account.randomizeIDs", @"Randomize Identifiers", @"", @"randomizeIDs"),
         ]),
-        OSMakeSection(@"Sesión", @[
-            OSButton(@"account.forceLogout", @"Cerrar sesión", @"", @"forceLogout"),
+        OSMakeSection(@"Session", @[
+            OSButton(@"account.forceLogout", @"Cerrar Session", @"", @"forceLogout"),
         ]),
     ]);
 
