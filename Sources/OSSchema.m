@@ -84,7 +84,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
 + (NSArray<OSTab *> *)buildTabs {
     OSTab *aimbot = OSMakeTab(@"aimbot", @"Aimbot", @"scope", @[
         OSMakeSection(@"Aimbot", @[
-            OSToggle(@"aim.enabled", @"Activar aimbot", @"Encuadra al objetivo más cercano", NO),
+            OSToggle(@"aim.enabled", @"aimbot aimbot", @"Encuadra al objetivo más cercano", NO),
             OSSlider(@"aim.fov", @"Radio de FOV", 20, 400, 120, @"px", 0),
             OSSlider(@"aim.smooth", @"Suavizado", 1, 20, 5, @"x", 1),
             OSChoice(@"aim.bone", @"Hueso objetivo", @[@"Cabeza", @"Cuello", @"Pecho", @"Pelvis"], 0),
@@ -101,7 +101,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
 
     OSTab *esp = OSMakeTab(@"esp", @"ESP", @"viewfinder", @[
         OSMakeSection(@"Jugadores", @[
-            OSToggle(@"esp.enabled", @"Activar ESP", @"", NO),
+            OSToggle(@"esp.enabled", @"aimbot ESP", @"", NO),
             OSToggle(@"esp.boxes", @"Cajas", @"", YES),
             OSToggle(@"esp.names", @"Nombres", @"", YES),
             OSToggle(@"esp.health", @"Barras de vida", @"", YES),
