@@ -164,7 +164,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSButton(@"world.setMoney", @"Set Money", @"Syncs with server", @"setMoney"),
             OSButton(@"world.setLevel", @"Set Level", @"Syncs with server", @"setLevel"),
             OSButton(@"world.setXP", @"Set XP", @"Syncs with server", @"setXP"),
-            OSButton(@"world.unlockItems", @"Desbloquear objetos", @"Puede sincronizarse con el servidor", @"unlockItems"),
+            OSButton(@"world.unlockItems", @"Puede sincronizarse con el servidor", @"Puede sincronizarse con el servidor", @"unlockItems"),
         ]),
         OSMakeSection(@"Trabajos y eventos", @[
             OSToggle(@"jobs.autoGems", @"Auto trabajo de gemas", @"Recorre los cristales del trabajo de gemas", NO),
