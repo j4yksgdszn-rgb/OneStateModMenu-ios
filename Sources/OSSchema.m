@@ -87,7 +87,7 @@ static OSTab *OSMakeTab(NSString *key, NSString *title, NSString *symbol, NSArra
             OSToggle(@"aim.enabled", @"aimbot aimbot", @"Encuadra al objetivo más cercano", NO),
             OSSlider(@"aim.fov", @"FOV Radius", 20, 400, 120, @"px", 0),
             OSSlider(@"aim.smooth", @"Smoothing", 1, 20, 5, @"x", 1),
-            OSChoice(@"aim.bone", @"Target Bone", @[@"Head", @"Neck", @"Pecho", @"Pelvis"], 0),
+            OSChoice(@"aim.bone", @"Target Bone", @[@"Head", @"Neck", @"Chest", @"Pelvis"], 0),
             OSToggle(@"aim.silent", @"Silent aim", @"Dispara sin mover la cámara", NO),
         ]),
         OSMakeSection(@"Opciones", @[
